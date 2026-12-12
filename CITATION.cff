@@ -1,0 +1,39 @@
+{
+  "cff-version": "1.2.0",
+  "type": "dataset",
+  "title": "東京大學醫學部沿革略史（入澤達吉，1923） / A Brief History of the Faculty of Medicine, University of Tokyo (1923) — General Library, The University of Tokyo",
+  "version": "0.2.0",
+  "message": "Cite the fixed version and source canvas or line identifier.",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "abstract": "Tatsukichi Irizawa’s Tōkyō Daigaku Igakubu Enkaku Ryakushi (A Brief History of the Faculty of Medicine, University of Tokyo), dated December 1923, is held by the General Library, The University of Tokyo (Records of the 50-year History, item 35; catalogue no. 353). This Japanese historical pamphlet recounts medical education in the late Tokugawa and early Meiji periods, the medical school and affiliated hospitals, foreign teaching staff, overseas study, degree conferral, and institutional reorganization leading to the Imperial University. Its chronology, personnel and organizational records support research on Japanese medical history, higher education and international exchange.\n\nThis dataset transcribes all nine high-resolution institutional canvases, including eleven numbered printed pages, cover text and separately recorded collection marks. It supplies source-linked JSON, diplomatic and reading-order TXT, TEI P5, annotation TSV, citation metadata and documentation. Historical kanji, kana, punctuation, Latin names and pagination are preserved; links use IIIF canvas and text-unit identifiers. The edition is AI-assisted, with separate readings and image-based adjudication, not human double collation or expert-certified text.",
+  "keywords": [
+    "醫學史",
+    "History of Medicine",
+    "日本醫學史",
+    "Japanese Medical History",
+    "醫學教育",
+    "Medical Education",
+    "大學史",
+    "History of Universities",
+    "醫院史",
+    "Hospital History",
+    "明治時代",
+    "Meiji Period",
+    "大正時代",
+    "Taisho Period",
+    "西洋醫學",
+    "Western Medicine",
+    "東京大學",
+    "University of Tokyo",
+    "數位人文",
+    "Digital Humanities"
+  ],
+  "doi": "10.5281/zenodo.25130856",
+  "url": "https://doi.org/10.5281/zenodo.25130856"
+}
